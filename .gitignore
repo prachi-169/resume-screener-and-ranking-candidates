@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+
+# Outputs / generated data
+dataset_preparation/dataset/
+evaluation/results/
+*.csv
+
+# Models cache (sentence-transformers downloads these locally)
+.cache/
